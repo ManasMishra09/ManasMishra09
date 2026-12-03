@@ -11,7 +11,7 @@ I’m a Full Stack Developer passionate about building scalable, responsive, and
 - 🧠 **Problem Solving:** Data Structures & Algorithms in C++
 - 🏆 **Achievement:** 1st Rank – Google × Accenture Agentic AI Hackathon
 - 📫 **Email:** manasmishra2401@gmail.com
-- 📄 **Resume:** [View My Resume](https://drive.google.com/file/d/1NB3v3UiqE_IPN0efc16O-6Tv1q83yW3k/view?usp=sharing)
+- 📄 **Resume:** [View My Resume](https://drive.google.com/file/d/16JQVVeGBBKx-h9Q91N9VJwVGctigTFKR/view?usp=sharing)
 
 ---
 
